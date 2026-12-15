@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leaf Doctor</string>
+    <string name="title">🍃 Leaf Doctor</string>
+    <string name="subtitle">EfficientNetB2 · 15 classes · on-device</string>
+    <string name="pick">Choose leaf photo</string>
+    <string name="preview_desc">Selected leaf photo</string>
+    <string name="running">Analysing…</string>
+    <string name="hint">Pick a leaf photo to classify.\n\n%d classes · fully offline\nNot a substitute for expert advice.</string>
+    <string name="timing">Inference: %d ms (offline, on-device)</string>
+</resources>

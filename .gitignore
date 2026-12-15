@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data (never commit datasets)
+data/raw/
+data/prepared/
+data/prepared_smoke/
+data/raw_smoke/
+
+# Training artifacts
+outputs/
+outputs_smoke/
+*.keras
+*.tflite
+*.h5
+
+# Local toolchains / SDKs
+.toolchain/
+
+# Build artifacts
+*.apk
+*.aab
+build_apk.log
+
+# Misc
+.ipynb_checkpoints/
+.DS_Store
+*_smoke/
+

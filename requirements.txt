@@ -1,0 +1,37 @@
+# ---------------------------------------------------------------------------
+# Plant Leaf Disease Classifier - Python dependencies
+# ---------------------------------------------------------------------------
+# Tested with Python 3.10 - 3.12.
+# NOTE: TensorFlow does not yet ship wheels for Python 3.13+/3.14, so use
+#       Python 3.12 (or older) when creating the virtual environment.
+#
+# Install everything with:
+#     pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+
+# Deep learning framework (includes Keras 3 and the tf.data input pipeline)
+tensorflow>=2.16,<2.21
+
+# Numerical / data handling
+numpy>=1.24,<2.3
+pandas>=2.0
+
+# Dataset splitting, metrics, class weights
+scikit-learn>=1.3
+
+# Plots (confusion matrix, training curves)
+matplotlib>=3.7
+seaborn>=0.13
+
+# Image loading for the prediction script / Gradio demo
+pillow>=10.0
+
+# Progress bars for long downloads
+tqdm>=4.66
+
+# Optional: needed only if you download the dataset straight from Kaggle
+# (requires a Kaggle API token in ~/.kaggle/kaggle.json)
+# kaggle>=1.6
+
+# Optional: interactive web demo (app.py)
+# gradio>=4.44
